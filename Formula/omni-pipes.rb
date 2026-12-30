@@ -1,8 +1,8 @@
 class OmniPipes < Formula
   desc "Pipes crawl across your terminal, in Rust"
   homepage "https://github.com/Zukioralian/omni-pipes"
-  url "https://crates.io/api/v1/crates/omni-pipes/0.1.0/download"
-  sha256 "bd46027b078eff578df80af2f05be0ac7a3a4dad9441826fd0b57b8719b65436"
+  url "https://crates.io/api/v1/crates/omni-pipes/0.2.0/download"
+  sha256 "81d360a7221816efe5990f37df412a73adc02245b2d18573b5db3e20b7bb978e"
   license "MIT"
 
   depends_on "rust" => :build
