@@ -2,7 +2,7 @@
 
 ```sh
 brew install Zukioralian/tap/omni-fetch
-brew install Zukioralian/tap/omni-iuse
+brew install Zukioralian/tap/iuse
 brew install Zukioralian/tap/rustpipes
 brew install Zukioralian/tap/zenbonsai
 brew install Zukioralian/tap/omni-cava
