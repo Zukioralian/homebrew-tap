@@ -1,8 +1,8 @@
 class OmniFetch < Formula
   desc "System information in the terminal, fast"
   homepage "https://github.com/Zukioralian/omni-fetch"
-  url "https://crates.io/api/v1/crates/omni-fetch-rs/0.2.3/download"
-  sha256 "505205832ae2158e442502bb3babf4db87f801401503fb088969ee4655164f7b"
+  url "https://crates.io/api/v1/crates/omni-fetch-rs/0.2.4/download"
+  sha256 "68691d0c7c5a330c88b279a3965abbf27e0cba5ab039293763be2e91c0ee0887"
   license "MIT"
 
   depends_on "rust" => :build
@@ -12,6 +12,6 @@ class OmniFetch < Formula
   end
 
   test do
-    assert_match "omni-fetch 0.2.3", shell_output("#{bin}/omni-fetch --version")
+    assert_match "omni-fetch 0.2.4", shell_output("#{bin}/omni-fetch --version")
   end
 end
