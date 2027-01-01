@@ -1,8 +1,8 @@
 class Iuse < Formula
   desc "I USE <DISTRO> BTW: ASCII-art banners for 454 distros and 109 DEs/WMs"
   homepage "https://github.com/Zukioralian/iuse"
-  url "https://crates.io/api/v1/crates/iuse/0.2.1/download"
-  sha256 "3302154b3cd07e4b635c53544213f47659e65fae60ca7d0d411dee96c6238ec0"
+  url "https://crates.io/api/v1/crates/iuse/0.2.2/download"
+  sha256 "e6404da1693bd9c8e73626ca285f5b9b2ca9580eb734f8e22deec1eb815063d3"
   license "MIT"
 
   depends_on "rust" => :build
